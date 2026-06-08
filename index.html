@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retruco 24</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <img src="logo.png" alt="Retruco 24" class="logo">
+
+        <div class="card">
+
+            <h2>Transferencias</h2>
+
+            <p class="texto">
+                Para transferir copiá el alias:
+            </p>
+
+            <button class="alias-btn" onclick="copiarAlias()">
+                britmon
+            </button>
+
+            <p id="mensaje"></p>
+
+            <div class="telefono">
+                <span>Número de celular</span>
+                <strong>3718635248</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function copiarAlias() {
+            navigator.clipboard.writeText("britmon");
+
+            document.getElementById("mensaje").innerHTML =
+                "✓ Alias copiado";
+        }
+    </script>
+
+</body>
+
+</html>
